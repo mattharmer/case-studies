@@ -58,8 +58,8 @@ I use AI-assisted development (Cursor and coding agents) to move faster, and I r
 
 **Problem.** Habit tracking is easy to start and hard to keep honest. I wanted a small, focused habit app I could test on real devices.
 
-**What I built.** Keptgrid (the Constancy project), a Flutter habit tracker, now in TestFlight and Google Play testing. The app and its marketing/legal site are in private repositories.
+**What I built.** Keptgrid (the Constancy project), a Flutter habit tracker. The app and its marketing/legal site are in private repositories.
 
 **Stack.** Flutter, Dart and Firebase, with store builds for iOS and Android (TestFlight and Play testing).
 
-**How I work.** Same workflow as the other apps: I implement with AI assistance, review the changes, and only then push builds into testing.
+**How I work.** Same workflow as the other apps: I implement with AI assistance, review the changes, and only then push builds.
