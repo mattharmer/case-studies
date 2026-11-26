@@ -2,7 +2,7 @@
 
 Public write-ups of sites and apps I have built and shipped. The product source stays in private repositories. I am happy to walk through architecture and demos in an interview.
 
-I use AI-assisted development (Cursor and coding agents) to move faster, and I review the output — code, copy and configuration — before it ships.
+I use AI-assisted development (Claude and coding agents) to move faster, and I review the output — code, copy and configuration — before it ships.
 
 **Matt Harmer** · Lake Macquarie, NSW · [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/) · [GitHub](https://github.com/mattharmer)
 
@@ -54,12 +54,14 @@ I use AI-assisted development (Cursor and coding agents) to move faster, and I r
 
 ## Keptgrid
 
-**Status:** Apple TestFlight and Google Play testing (not a public store listing yet).
+**Live site:** [keptgrid.app](https://keptgrid.app)
+
+**Status:** Live on App Store and Play Store.
 
 **Problem.** Habit tracking is easy to start and hard to keep honest. I wanted a small, focused habit app I could test on real devices.
 
 **What I built.** Keptgrid (the Constancy project), a Flutter habit tracker. The app and its marketing/legal site are in private repositories.
 
-**Stack.** Flutter, Dart and Firebase, with store builds for iOS and Android (TestFlight and Play testing).
+**Stack.** Flutter, Dart and Firebase, with store builds for iOS and Android.
 
 **How I work.** Same workflow as the other apps: I implement with AI assistance, review the changes, and only then push builds.
