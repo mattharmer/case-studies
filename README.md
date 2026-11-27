@@ -17,6 +17,14 @@ A Claude Project and on-shift web app for a fictional hotel, built as a worked e
 
 ---
 
+## Hunter Ridge Site Assistant
+
+**Repo:** [github.com/mattharmer/hunter-ridge-site-assistant](https://github.com/mattharmer/hunter-ridge-site-assistant)  
+**Live app:** [mattharmer.github.io/hunter-ridge-site-assistant](https://mattharmer.github.io/hunter-ridge-site-assistant/)
+
+A Claude Project and site web app for a fictional Hunter region builder, built as a worked example of the same method as Lakeside, in a construction setting: capture how the job actually runs, put it in a tool staff can use, and make sure the assistant knows when to stop — including refusals on pricing and structural questions.
+
+---
 ## BrewCraft
 
 **Repo:** [github.com/mattharmer/brewcraft](https://github.com/mattharmer/brewcraft)
