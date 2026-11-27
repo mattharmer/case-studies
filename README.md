@@ -1,10 +1,51 @@
 # Case studies
 
-Public write-ups of sites and apps I have built and shipped. The product source stays in private repositories. I am happy to walk through architecture and demos in an interview.
+Public write-ups of sites, apps and workshop builds I have shipped or documented. Product source for the live shops and apps stays in private repositories. I am happy to walk through architecture and demos in an interview.
 
 I use AI-assisted development (Claude and coding agents) to move faster, and I review the output — code, copy and configuration — before it ships.
 
 **Matt Harmer** · Lake Macquarie, NSW · [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/) · [GitHub](https://github.com/mattharmer)
+
+---
+
+## Lakeside Shift Assistant
+
+**Repo:** [github.com/mattharmer/lakeside-shift-assistant](https://github.com/mattharmer/lakeside-shift-assistant)  
+**Live app:** [mattharmer.github.io/lakeside-shift-assistant](https://mattharmer.github.io/lakeside-shift-assistant/)
+
+A Claude Project and on-shift web app for a fictional hotel, built as a worked example of how I would work with an owner-led team: capture how the job actually runs, put it in a tool staff can use, and make sure the assistant knows when to stop. A second, lighter pack for a fictional trades business is in the same repository.
+
+---
+
+## BrewCraft
+
+**Repo:** [github.com/mattharmer/brewcraft](https://github.com/mattharmer/brewcraft)
+
+A beer and kombucha brew controller I designed and built myself — PCB in KiCad, soldered by me, with an ESP32 that serves a phone control page over its own Wi-Fi access point.
+
+---
+
+## MAFIL
+
+**Repo:** [github.com/mattharmer/mafil](https://github.com/mattharmer/mafil)
+
+MAFIL (Movement Autonomous Feedback Image Learning), a Raspberry Pi robot-car build with motors, sensors, a camera and on-device object detection, plus a Blender model of the chassis.
+
+---
+
+## 12 V pack from salvaged 18650 cells
+
+**Repo:** [github.com/mattharmer/18650-car-battery](https://github.com/mattharmer/18650-car-battery)
+
+A 12 V pack built from good 18650 cells taken from old laptops at Netlink Computers, with a lithium-ion safety note in the README.
+
+---
+
+## Garden automation
+
+**Repo:** [github.com/mattharmer/Garden_Automation](https://github.com/mattharmer/Garden_Automation)
+
+An automated watering system: soil moisture, temperature and light sensing, a relay-driven pump, and a small PHP endpoint for the readings.
 
 ---
 
@@ -34,7 +75,7 @@ I use AI-assisted development (Claude and coding agents) to move faster, and I r
 
 **Stack.** Astro and TypeScript for the site, with CI/CD. Flutter, Dart and Firebase for the app, with store builds via Codemagic.
 
-**How I work.** I write the hospitality content from 30 years of venue operations, and I build and review the site and app with AI-assisted development.
+**How I work.** I write the hospitality content from venue operations, and I build and review the site and app with AI-assisted development.
 
 ---
 
