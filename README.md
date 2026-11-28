@@ -38,7 +38,7 @@ MAFIL (Movement Autonomous Feedback Image Learning), a Raspberry Pi robot-car bu
 **Repo:** [github.com/mattharmer/Fish-Identifier-Model](https://github.com/mattharmer/Fish-Identifier-Model)  
 **Case study:** [fish-identifier/](fish-identifier/)
 
-A 2020 learning project: a TensorFlow / Keras model that identifies 12 fish species from photographs, using a frozen Inception-ResNet-v2 CNN as a feature extractor and a custom classification head, trained on a 12-class fish image dataset (fish_filtered_12.1).
+A 2020 learning project: a TensorFlow / Keras model that identifies 12 fish species from photographs, using a frozen Inception-ResNet-v2 CNN as a feature extractor and a custom classification head, trained on a 12-class fish image dataset I collected myself (fish_filtered_12.1).
 
 ---
 

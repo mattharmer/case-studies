@@ -1,16 +1,16 @@
 # Fish Identifier
 
-A 2020 learning project: a TensorFlow / Keras model that identifies 12 fish species from photographs. It uses a frozen [Inception-ResNet-v2](https://tfhub.dev/google/imagenet/inception_resnet_v2/feature_vector/4) convolutional network as a feature extractor, with a small classification head I trained on a 12-class fish image dataset (fish_filtered_12.1).
+A 2020 learning project: a TensorFlow / Keras model that identifies 12 fish species from photographs. It uses a frozen [Inception-ResNet-v2](https://tfhub.dev/google/imagenet/inception_resnet_v2/feature_vector/4) convolutional network as a feature extractor, with a small classification head I trained on a 12-class fish image dataset I collected myself (fish_filtered_12.1).
 
 **Matt Harmer** · Lake Macquarie, NSW · [LinkedIn](https://www.linkedin.com/in/matt-harmer-me/) · [GitHub](https://github.com/mattharmer)
 
-Source notebook: [github.com/mattharmer/Fish-Identifier-Model](https://github.com/mattharmer/Fish-Identifier-Model) (`pAIrate_gpu_12.1.ipynb`). This is a research snapshot from 2020, trained in Anaconda with TensorFlow, not a production model.
+Source notebook: [`pAIrate_gpu_12.1.ipynb`](https://github.com/mattharmer/Fish-Identifier-Model/blob/master/pAIrate_gpu_12.1.ipynb) in [mattharmer/Fish-Identifier-Model](https://github.com/mattharmer/Fish-Identifier-Model) (default branch `master`). This is a research snapshot from 2020, trained in Anaconda with TensorFlow, not a production model. The source repo is MIT licensed (the licence is being added in [Fish-Identifier-Model PR #3](https://github.com/mattharmer/Fish-Identifier-Model/pull/3)).
 
 ---
 
 ## Problem
 
-I wanted to see whether a convolutional neural network could tell similar-looking reef fish apart from ordinary photographs, using a 12-class fish image dataset (fish_filtered_12.1). The practical test was: given a photo, which of 12 species is it?
+I wanted to see whether a convolutional neural network could tell similar-looking reef fish apart from ordinary photographs, using a 12-class fish image dataset I collected myself (fish_filtered_12.1). The practical test was: given a photo, which of 12 species is it?
 
 ## Approach
 
@@ -122,8 +122,8 @@ There is no confusion matrix, no per-class precision or recall, and no separate 
 
 This is a 2020 notebook. It expects a Python 3.7 environment with TensorFlow 2.1 and TensorFlow Hub, as originally used in Anaconda, plus the other imports in the first cells (`matplotlib`, and so on).
 
-1. Clone [mattharmer/Fish-Identifier-Model](https://github.com/mattharmer/Fish-Identifier-Model).
-2. Open `pAIrate_gpu_12.1.ipynb` in Jupyter or another notebook viewer.
+1. Clone [mattharmer/Fish-Identifier-Model](https://github.com/mattharmer/Fish-Identifier-Model) (default branch `master`).
+2. Open [`pAIrate_gpu_12.1.ipynb`](https://github.com/mattharmer/Fish-Identifier-Model/blob/master/pAIrate_gpu_12.1.ipynb) in Jupyter or another notebook viewer.
 3. Run the cells in order. The data cell downloads `fish_filtered_12.1.zip` from `https://mattharmer.me/fish_filtered_12.1.zip`.
 
 Two caveats: there is no `requirements.txt` in the source repository, and the dataset is not stored in GitHub. A later audit of mattharmer.me returned an error, so that download may no longer work. If the zip is not reachable, the notebook will stop at the data cell. The trained `exp_saved_model` folder was never committed, so a saved model is only produced if you train it again.
@@ -141,6 +141,6 @@ If I picked this up again, I would:
 ## What this shows
 
 - TensorFlow and Keras, including transfer learning with a convolutional network (Inception-ResNet-v2) rather than only a toy dense model
-- Practical data work: a 12-class fish image dataset (fish_filtered_12.1), an 80/20 split, resizing, augmentation and a training loop on a GPU
+- Practical data work: a 12-class fish image dataset I collected myself (fish_filtered_12.1), an 80/20 split, resizing, augmentation and a training loop on a GPU
 - Python, Jupyter, and saving a TensorFlow SavedModel
 - An honest 2020 learning snapshot: the architecture and the training setup are in the notebook, the exact final scores were not written out as numbers, and the project was not taken to a production app
