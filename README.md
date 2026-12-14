@@ -29,7 +29,7 @@ A beer and kombucha brew controller I designed and built myself — PCB in KiCad
 
 **Repo:** [github.com/mattharmer/mafil](https://github.com/mattharmer/mafil)
 
-MAFIL (Movement Autonomous Feedback Image Learning), a Raspberry Pi robot-car build with motors, sensors, a camera and on-device object detection, plus a Blender model of the chassis.
+MAFIL (Movement Autonomous Feedback Image Learning), a Raspberry Pi robot-car build with motors, sensors, a camera and on-device object detection, plus a Blender model of the chassis. Mock mode lets you run the stack on a desktop without a Pi; pytest smoke tests run in GitHub Actions. The `docker/` folder packages the voice menu with offline TTS — typed commands in mock, or spoken with a microphone.
 
 ---
 
